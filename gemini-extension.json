@@ -1,0 +1,24 @@
+{
+  "name": "receiptedit",
+  "version": "1.0.0",
+  "description": "Free invoice and receipt PDFs, EU e-invoices and US sales tax by state or ZIP, through the ReceiptEdit MCP server.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "receiptedit": {
+      "url": "https://receiptedit.com/api/mcp",
+      "type": "http",
+      "headers": {
+        "Authorization": "Bearer ${RECEIPTEDIT_BEARER}"
+      },
+      "timeout": 120000
+    }
+  },
+  "settings": [
+    {
+      "name": "ReceiptEdit API key (optional)",
+      "description": "Free key (re_live_...) from https://receiptedit.com/account/developer. It raises the limit from 5 documents a day to 300 a month. Press Enter to skip.",
+      "envVar": "RECEIPTEDIT_BEARER",
+      "sensitive": true
+    }
+  ]
+}
