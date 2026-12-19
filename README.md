@@ -10,7 +10,7 @@ It is free. No sign-in is needed.
 gemini extensions install https://github.com/receiptedit/receiptedit-gemini-extension
 ```
 
-During install you are asked for an API key. It is optional: press Enter to skip.
+During install you are asked for an API key. It is optional: press Enter to skip. Gemini CLI may then note that the setting is missing; the extension still works without it.
 
 ## What you can do
 
